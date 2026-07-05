@@ -1,0 +1,57 @@
+/* 🔥 MAIN GRID (LinkedIn style) */
+.feed-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr 300px;
+  gap: 20px;
+  align-items: start;
+}
+
+/* 🔥 LEFT SIDEBAR (FIXED) */
+.left {
+  position: sticky;
+  top: 80px; /* adjust based on header height */
+  height: fit-content;
+}
+
+/* 🔥 RIGHT SIDEBAR (FIXED) */
+.right {
+  position: sticky;
+  top: 80px;
+  height: fit-content;
+}
+
+/* 🔥 CENTER FEED (SCROLL NATURAL) */
+.center {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* 🔥 FEED TITLE */
+.feed-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* 🔥 SENTINEL */
+.scroll-anchor {
+  height: 20px;
+}
+
+/* 🔥 REMOVE OLD SCROLL BUG */
+.layout {
+  all: unset;
+}
+
+/* 🔥 RESPONSIVE */
+@media (max-width: 1000px) {
+  .feed-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .left,
+  .right {
+    position: static;
+  }
+}

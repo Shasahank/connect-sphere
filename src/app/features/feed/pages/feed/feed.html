@@ -1,0 +1,29 @@
+<div class="feed-layout">
+  <!-- LEFT -->
+  <div class="left">
+    <app-profile-sidebar></app-profile-sidebar>
+  </div>
+
+  <!-- CENTER -->
+  <div class="center">
+    <h3 class="feed-title">Feed</h3>
+
+    <app-feed-filter (filterChanged)="onFilterChange($event)"></app-feed-filter>
+
+    @for (post of visiblePosts(); track post.id) {
+      <app-post-card
+        [post]="post"
+        [user]="post.author"
+        (likeClicked)="onLike(post.id)"
+      ></app-post-card>
+    }
+
+    <!-- Sentinel -->
+    <div #sentinel class="scroll-anchor"></div>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="right">
+    <app-suggestions></app-suggestions>
+  </div>
+</div>

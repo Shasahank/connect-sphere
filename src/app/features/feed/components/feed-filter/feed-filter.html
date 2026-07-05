@@ -1,0 +1,18 @@
+<div class="filter-container">
+  <!-- 🔍 Search -->
+  <div class="search-box">
+    <span class="icon">🔍</span>
+    <input
+      type="text"
+      placeholder="Search posts..."
+      [ngModel]="search()"
+      (ngModelChange)="onSearchChange($event)"
+    />
+  </div>
+
+  <!-- 👤 Toggle -->
+  <label class="toggle">
+    <input type="checkbox" [checked]="showMyPostsOnly()" (change)="toggleMyPosts()" />
+    <span>My Posts</span>
+  </label>
+</div>

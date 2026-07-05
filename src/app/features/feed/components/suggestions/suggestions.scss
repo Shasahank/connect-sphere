@@ -1,0 +1,62 @@
+/* 🔥 CARD */
+.suggestions {
+  background: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+  padding: 16px;
+}
+
+/* 🔥 TITLE */
+.suggestions h3 {
+  margin: 0 0 12px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* 🔥 USER ROW */
+.user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+/* 🔥 AVATAR */
+.user img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+/* 🔥 INFO */
+.info {
+  flex: 1;
+}
+
+.name {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.headline {
+  font-size: 12px;
+  color: gray;
+}
+
+/* 🔥 FOLLOW BUTTON */
+.follow-btn {
+  border: 1px solid #0a66c2;
+  background: transparent;
+  color: #0a66c2;
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.follow-btn:hover {
+  background: #0a66c2;
+  color: white;
+}

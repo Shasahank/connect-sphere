@@ -1,0 +1,30 @@
+<div class="auth-wrapper">
+  <div class="auth-container">
+    <h2>Join ConnectSphere</h2>
+
+    <form [formGroup]="signupForm" (ngSubmit)="onSubmit()">
+      <div class="form-group">
+        <input type="text" placeholder="Full Name" formControlName="name" />
+      </div>
+
+      <div class="form-group">
+        <input type="email" placeholder="Email" formControlName="email" />
+      </div>
+
+      <div class="form-group">
+        <input type="password" placeholder="Password" formControlName="password" />
+      </div>
+
+      <div class="form-group">
+        <input type="password" placeholder="Confirm Password" formControlName="confirmPassword" />
+      </div>
+
+      <!-- 🔥 Password mismatch -->
+      <small *ngIf="signupForm.errors?.['mismatch']"> Passwords do not match </small>
+
+      <button type="submit">Join now</button>
+
+      <p class="error" *ngIf="errorMessage">{{ errorMessage }}</p>
+    </form>
+  </div>
+</div>

@@ -1,0 +1,97 @@
+/* 🔥 FULL PAGE CENTER */
+.auth-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+/* 🔥 CARD */
+.auth-container {
+  width: 350px;
+  padding: 32px;
+  background: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* 🔥 TITLE */
+.auth-container h2 {
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #000000e6;
+}
+
+/* 🔥 INPUT GROUP */
+.form-group {
+  margin-bottom: 14px;
+}
+
+/* 🔥 INPUT */
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+/* 🔥 FOCUS */
+input:focus {
+  outline: none;
+  border-color: #0a66c2;
+  box-shadow: 0 0 0 1px #0a66c2;
+}
+
+/* 🔥 ERROR TEXT */
+small {
+  color: #d32f2f;
+  font-size: 12px;
+}
+
+/* 🔥 BUTTON */
+button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  background: #0a66c2;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+/* 🔥 BUTTON HOVER */
+button:hover {
+  background: #004182;
+}
+
+/* 🔥 ERROR MESSAGE */
+.error {
+  margin-top: 10px;
+  color: #d32f2f;
+  font-size: 13px;
+}
+
+/* 🔥 SIGNUP SECTION */
+.signup-section {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+}
+
+.signup-section a {
+  color: #0a66c2;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 4px;
+}
+
+.signup-section a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,26 @@
+<div class="profile-card" *ngIf="user() as u">
+  <!-- 🔥 COVER -->
+  <div class="cover"></div>
+
+  <!-- 🔥 AVATAR -->
+  <img class="avatar" [src]="u.avatar" alt="profile" />
+
+  <!-- 🔥 INFO -->
+  <div class="info">
+    <h3>{{ u.firstName }} {{ u.lastName }}</h3>
+    <p class="headline">{{ u.headline }}</p>
+    <p class="company">{{ u.company }}</p>
+  </div>
+
+  <!-- 🔥 STATS (dummy for UI feel) -->
+  <div class="stats">
+    <div>
+      <p class="label">Connections</p>
+      <p class="value">120</p>
+    </div>
+    <div>
+      <p class="label">Profile Views</p>
+      <p class="value">45</p>
+    </div>
+  </div>
+</div>

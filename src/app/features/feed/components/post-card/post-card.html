@@ -1,0 +1,38 @@
+<div class="post">
+  <!-- 🔥 HEADER -->
+  <div class="post-header">
+    <img class="avatar" [src]="user()?.avatar" alt="profile" />
+
+    <div class="user-info">
+      <h4>{{ user()?.firstName }} {{ user()?.lastName }}</h4>
+      <small class="meta">2h • 🌍</small>
+    </div>
+  </div>
+
+  <!-- CONTENT -->
+  <p class="content">{{ post()?.content }}</p>
+
+  <!-- 🔥 STATS -->
+  <div class="stats">
+    <span>👍 {{ likeCount()}}</span>
+  </div>
+
+  <!-- 🔥 ACTIONS -->
+  <div class="actions">
+    <button (click)="like()">👍 Like</button>
+
+    <button (click)="toggleComments()">💬 {{ showComments() ? 'Hide' : 'Comment' }}</button>
+  </div>
+
+  <!-- COMMENTS -->
+  @if (showComments()) {
+    <div class="comments">
+      <input type="text" placeholder="Add a comment..." />
+
+      <div class="comment">
+        <strong>User1</strong>
+        <p>Nice post!</p>
+      </div>
+    </div>
+  }
+</div>

@@ -1,0 +1,129 @@
+/* 🔥 HEADER BASE */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* 🔥 CONTAINER (centered like LinkedIn) */
+.header-container {
+  max-width: 1128px;
+  margin: 0 auto;
+  padding: 10px 16px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 🔷 LOGO */
+.logo {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #0a66c2; /* LinkedIn blue */
+}
+
+/* 🔥 NAV */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* 🔗 LINKS */
+.nav a {
+  text-decoration: none;
+  color: #555;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 6px 4px;
+  transition: color 0.2s;
+}
+
+.nav a:hover {
+  color: #0a66c2;
+}
+
+/* 🔔 Notification */
+.notification {
+  position: relative;
+}
+
+/* 🔔 Bell Button */
+.notification button {
+  background: #f3f2ef;
+  border: none;
+  border-radius: 50%;
+  padding: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.2s;
+}
+
+.notification button:hover {
+  background: #e0e0e0;
+}
+
+/* 🔽 Dropdown */
+.dropdown {
+  position: absolute;
+  right: 0;
+  top: 45px;
+  width: 280px;
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  padding: 10px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+/* 📄 Notification Item */
+.item {
+  padding: 10px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.item:hover {
+  background: #f3f2ef;
+}
+
+.item p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.item small {
+  color: gray;
+  font-size: 12px;
+}
+
+/* ❌ Empty */
+.empty {
+  text-align: center;
+  color: gray;
+  font-size: 13px;
+}
+
+/* 🚪 Logout Button */
+.logout-btn {
+  padding: 6px 14px;
+  border: 1px solid #0a66c2;
+  background: transparent;
+  color: #0a66c2;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.logout-btn:hover {
+  background: #0a66c2;
+  color: white;
+}

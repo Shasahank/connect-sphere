@@ -1,0 +1,52 @@
+/* 🔥 CONTAINER */
+.filter-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 12px;
+  background: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+}
+
+/* 🔍 SEARCH BOX */
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f3f2ef;
+  padding: 6px 10px;
+  border-radius: 20px;
+  width: 260px;
+}
+
+/* 🔍 ICON */
+.icon {
+  font-size: 14px;
+  color: gray;
+}
+
+/* 🔍 INPUT */
+.search-box input {
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 14px;
+  width: 100%;
+}
+
+/* 👤 TOGGLE */
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* 🔥 CUSTOM CHECKBOX LOOK */
+.toggle input {
+  accent-color: #0a66c2;
+  cursor: pointer;
+}

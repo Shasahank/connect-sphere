@@ -1,0 +1,17 @@
+<div class="suggestions">
+  <h3>People you may know</h3>
+
+  @for (u of users(); track u.id) {
+    <div class="user">
+      <img [src]="u.avatar" alt="user" />
+
+      <div class="info">
+        <p class="name">{{ u.firstName }} {{ u.lastName }}</p>
+        <small class="headline">{{ u.headline }}</small>
+      </div>
+
+      <!-- 🔥 FOLLOW BUTTON (UI only) -->
+      <button class="follow-btn">Follow</button>
+    </div>
+  }
+</div>

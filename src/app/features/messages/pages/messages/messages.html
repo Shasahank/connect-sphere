@@ -1,0 +1,57 @@
+<div class="layout">
+  <!-- LEFT -->
+  <div class="sidebar">
+    <h3>Conversations</h3>
+
+    @for (c of conversations(); track c.id) {
+      <div
+        class="conversation"
+        (click)="selectConversation(c)"
+        tabindex="0"
+        role="button"
+        (keydown.enter)="selectConversation(c)"
+        aria-label="Open conversation"
+      >
+        @if (getOtherUser(c)) {
+          <p>
+            {{ getOtherUser(c)?.firstName }}
+            {{ getOtherUser(c)?.lastName }}
+          </p>
+        } @else {
+          <p>Unknown User</p>
+        }
+      </div>
+    }
+  </div>
+
+  <!-- RIGHT -->
+  <div class="chat">
+    @if (selectedConversation()) {
+      <h3>Chat</h3>
+
+      <!-- 🔥 aria-live for new messages -->
+      <div class="messages" #scrollContainer aria-live="polite">
+        @for (m of messages(); track m) {
+          <div class="message" [class.own]="m.authorId === currentUserId">
+            <p>{{ m.content }}</p>
+            <small>{{ m.createdAt | date: 'shortTime' }}</small>
+          </div>
+        }
+      </div>
+
+      <div class="input-box">
+        <input
+          type="text"
+          [value]="newMessage()"
+          (input)="newMessage.set($any($event.target).value)"
+          placeholder="Type a message..."
+          aria-label="Type your message"
+        />
+
+        <button (click)="sendMessage()" aria-label="Send message">Send</button>
+      </div>
+    } @else {
+      <p>Select a conversation</p>
+    }
+  </div>
+</div>

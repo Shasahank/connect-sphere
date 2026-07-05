@@ -1,0 +1,36 @@
+<header class="header">
+  <div class="header-container">
+    <!-- 🔷 LOGO -->
+    <h2 class="logo">ConnectSphere</h2>
+
+    @if (showNav()) {
+      <nav class="nav">
+        <a routerLink="/feed">Feed</a>
+        <a routerLink="/messages">Messages</a>
+        <a routerLink="/profile/edit">Profile</a>
+
+        <!-- 🔔 Notification -->
+        <div class="notification">
+          <button (click)="toggleDropdown()" aria-label="Open notifications">🔔</button>
+
+          @if (showDropdown()) {
+            <div class="dropdown" role="region" aria-live="polite" aria-label="Notifications list">
+              @if (notifications().length === 0) {
+                <p class="empty">No notifications</p>
+              }
+
+              @for (n of notifications(); track n) {
+                <div class="item">
+                  <p>{{ n.message }}</p>
+                  <small>{{ n.time }}</small>
+                </div>
+              }
+            </div>
+          }
+        </div>
+
+        <button class="logout-btn" (click)="logout()">Logout</button>
+      </nav>
+    }
+  </div>
+</header>

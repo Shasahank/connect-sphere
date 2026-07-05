@@ -1,0 +1,39 @@
+.footer {
+  background: #ffffff; /* 🔥 remove blue */
+  border-top: 1px solid #e0e0e0;
+  font-size: 13px;
+  color: #666;
+  padding: 12px 0;
+}
+
+/* 🔥 container aligned with app */
+.footer-container {
+  max-width: 1128px;
+  margin: 0 auto;
+  padding: 0 16px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 🔗 links */
+.links {
+  display: flex;
+  gap: 16px;
+}
+
+.links a {
+  color: #666;
+  text-decoration: none;
+}
+
+.links a:hover {
+  color: #1976d2;
+  text-decoration: underline;
+}
+
+/* 📄 copyright */
+.copyright {
+  margin: 0;
+}

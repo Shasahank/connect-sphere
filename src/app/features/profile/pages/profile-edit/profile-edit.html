@@ -1,0 +1,51 @@
+<div class="edit-wrapper">
+  <div class="edit-card">
+    <h2>Edit Profile</h2>
+
+    <form [formGroup]="form" (ngSubmit)="onSubmit()">
+      <!-- First Name -->
+      <div class="form-group">
+        <label for="firstName">First Name</label>
+        <input id="firstName" formControlName="firstName" />
+
+        @if (form.controls.firstName.touched && form.controls.firstName.invalid) {
+          <small class="error">First Name is required</small>
+        }
+      </div>
+
+      <!-- Last Name -->
+      <div class="form-group">
+        <label for="lastName">Last Name</label>
+        <input id="lastName" formControlName="lastName" />
+
+        @if (form.controls.lastName.touched && form.controls.lastName.invalid) {
+          <small class="error">Last Name is required</small>
+        }
+      </div>
+
+      <!-- Headline -->
+      <div class="form-group">
+        <label for="headline">Headline</label>
+        <input id="headline" formControlName="headline" />
+
+        @if (form.controls.headline.pending) {
+          <small class="pending">Checking...</small>
+        }
+
+        @if (form.controls.headline.errors?.['forbidden']) {
+          <small class="error">Headline contains forbidden word</small>
+        }
+      </div>
+
+      <!-- Company -->
+      <div class="form-group">
+        <label for="company">Company</label>
+        <input id="company" formControlName="company" />
+      </div>
+
+      <button type="submit" [disabled]="form.invalid">
+        Save Changes
+      </button>
+    </form>
+  </div>
+</div>

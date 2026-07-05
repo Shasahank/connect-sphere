@@ -1,0 +1,96 @@
+/* 🔥 PAGE WRAPPER */
+.edit-wrapper {
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+/* 🔥 CARD */
+.edit-card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* 🔥 TITLE */
+.edit-card h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* 🔥 FORM */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* 🔥 GROUP */
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+/* 🔥 LABEL */
+label {
+  font-size: 13px;
+  margin-bottom: 4px;
+  color: #555;
+}
+
+/* 🔥 INPUT */
+input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #0a66c2;
+  box-shadow: 0 0 0 1px #0a66c2;
+}
+
+/* 🔥 ERROR */
+.error {
+  color: #d32f2f;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+/* 🔥 PENDING */
+.pending {
+  color: #f39c12;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+/* 🔥 BUTTON */
+button {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  background: #0a66c2;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #004182;
+}
+
+button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}

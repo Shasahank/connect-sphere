@@ -1,0 +1,94 @@
+.layout {
+  display: flex;
+  height: calc(100vh - 130px);
+}
+
+/* LEFT */
+.sidebar {
+  width: 30%;
+  border-right: 1px solid #ddd;
+  padding: 15px;
+  background: #f9f9f9;
+}
+
+.conversation {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+.conversation:hover {
+  background: #eee;
+}
+
+/* RIGHT */
+.chat {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+}
+
+/* 🔥 SCROLL AREA */
+.messages {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* MESSAGE BASE */
+.message {
+  background: #e3f2fd;
+  padding: 10px;
+  border-radius: 10px;
+  max-width: 60%;
+}
+
+/* 🔥 OWN MESSAGE (RIGHT SIDE) */
+.message.own {
+  align-self: flex-end;
+  background: #1976d2;
+  color: white;
+}
+
+/* TEXT */
+.message p {
+  margin: 0;
+}
+
+/* TIME */
+.message small {
+  display: block;
+  font-size: 10px;
+  margin-top: 4px;
+  opacity: 0.7;
+}
+
+/* INPUT */
+.input-box {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.input-box input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.input-box button {
+  padding: 10px 16px;
+  border: none;
+  background: #1976d2;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.input-box button:hover {
+  background: #125aa0;
+}

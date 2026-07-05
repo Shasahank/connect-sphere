@@ -1,0 +1,107 @@
+/* 🔥 POST CARD */
+.post {
+  background: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+  padding: 16px;
+}
+
+/* 🔥 HEADER */
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+/* 🔥 AVATAR */
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+}
+
+/* USER INFO */
+.user-info h4 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.meta {
+  font-size: 12px;
+  color: gray;
+}
+
+/* 🔥 CONTENT */
+.content {
+  font-size: 14px;
+  margin: 10px 0 14px;
+  line-height: 1.5;
+}
+
+/* 🔥 STATS */
+.stats {
+  font-size: 13px;
+  color: #666;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+/* 🔥 ACTIONS */
+.actions {
+  display: flex;
+  justify-content: space-around;
+  padding-top: 8px;
+}
+
+/* 🔥 ACTION BUTTONS */
+.actions button {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 8px 0;
+  font-size: 14px;
+  color: #555;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.actions button:hover {
+  background: #f3f2ef;
+}
+
+/* 🔥 COMMENTS */
+.comments {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+}
+
+/* INPUT */
+.comments input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  margin-bottom: 10px;
+  outline: none;
+}
+
+.comments input:focus {
+  border-color: #0a66c2;
+}
+
+/* COMMENT */
+.comment {
+  background: #f3f2ef;
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.comment strong {
+  display: block;
+  font-size: 13px;
+}

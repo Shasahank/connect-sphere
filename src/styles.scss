@@ -1,1 +1,42 @@
-/* You can add global styles to this file, and also import other style files */
+/* 🔥 RESET */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  background: #f3f2ef; /* LinkedIn background */
+  color: #000000e6;
+}
+
+/* 🔥 GLOBAL CONTAINER WIDTH */
+.container {
+  max-width: 1128px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* 🔥 GLOBAL CARD STYLE */
+.card {
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+  padding: 16px;
+}
+
+/* 🔥 SCROLL FIX */
+html, body {
+  height: 100%;
+}
+
+/* 🔥 LINKS */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 🔥 BUTTON BASE */
+button {
+  font-family: inherit;
+}
